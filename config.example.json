@@ -1,0 +1,34 @@
+{
+  "title": "Tapp Hub",
+  "subtitle": "Services running on this server",
+  "services": [
+    {
+      "name": "Memos",
+      "url": "http://server:5230",
+      "description": "Quick notes and memos",
+      "icon": "memos",
+      "color": "#34d399"
+    },
+    {
+      "name": "Navidrome",
+      "url": "http://server:4533",
+      "description": "Music streaming server",
+      "icon": "navidrome",
+      "color": "#38bdf8"
+    },
+    {
+      "name": "tapp-Drive",
+      "url": "http://server:4081",
+      "description": "Personal cloud drive",
+      "icon": "drive",
+      "color": "#a78bfa"
+    },
+    {
+      "name": "Copkit",
+      "url": "https://server:9090",
+      "description": "Self-hosted coding assistant",
+      "icon": "copkit",
+      "color": "#fbbf24"
+    }
+  ]
+}
